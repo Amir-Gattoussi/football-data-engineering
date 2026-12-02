@@ -67,3 +67,16 @@ Explored with match 8658 (2018 World Cup final, France 4, Croatia 2). The 2018 W
 - Shot end locations and `end_z`: add later as their own change?
 - How should the `freeze_frame` table be keyed and partitioned?
 - What does kloppy handle that my loader does not?
+
+## Kloppy
+- Comparing what Kloppy does relative to standard loader
+### Lessons learnt
+- loading using statsbomb library `(using match_id, coordinates, engine)`
+- Loading and using Polars library
+- Kloppy does not use or load xG, due to different ways of calculating xG across different providers
+- Own goal is listed only once in Kloppy, it deletes the mirror event
+- Kloppy creates extra rows using same ids, adding a prefix to differenciate them (out, pass, duel)
+- Extra information added for specific requests, whilst keeping structure
+- Reading the kloppy documentation, you can load data that is not included in kloppy data model using `event_factory` to create and include the event
+### Questions
+- Why drop the mirror card event ? how does that help the data model
