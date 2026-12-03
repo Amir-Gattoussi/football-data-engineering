@@ -1,6 +1,6 @@
 # football-data-foundations
 Project
-Hand-built tools for loading and standardising football (soccer) data,
+Road from hand-built tools to production setup for loading and standardising football (soccer) data,
 starting with StatsBomb open event data. A learning project toward
 football data engineering.
 
